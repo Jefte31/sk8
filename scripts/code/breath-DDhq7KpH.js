@@ -1,0 +1,1 @@
+var e=[],t=null,n=()=>new Promise(n=>{if(!globalThis.document?.hidden)return setTimeout(n);t||((t=new MessageChannel).port1.onmessage=()=>e.shift()?.()),e.push(n),t.port2.postMessage(0)});export{n as t};

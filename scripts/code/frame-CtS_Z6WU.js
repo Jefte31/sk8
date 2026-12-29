@@ -1,0 +1,1 @@
+var e=16/9,t=1.5,n=2.4;function r(r,i,a=!1){let o=r,s=Math.round(r/e),c=e;s>i&&(s=i,o=Math.round(i*e));let l=[o,s];return!a&&(o<r||s<i)&&(c=Math.min(n,Math.max(t,r/i)),o=c===2.4?Math.round(i*n):r,s=c===1.5?Math.round(r/t):i),{x:(r-o)/2,y:(i-s)/2,w:o,h:s,aspect:c,core:l}}export{r as n,e as t};

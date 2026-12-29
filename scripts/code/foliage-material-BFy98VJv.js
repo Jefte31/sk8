@@ -1,0 +1,1 @@
+export{t as collectSpecies,n as createFoliageField,r as foliageMaterialFromGLTF,a as makeFoliageMaterial,o as makeImpostorMaterial,s as placeAlongPath,c as quality,l as setFoliageDither,u as setWake,i as t,d as updateWind,f as wind}from"./foliage-material-DKaZu_LK.js";
